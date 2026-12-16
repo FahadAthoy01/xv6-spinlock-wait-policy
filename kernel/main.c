@@ -15,6 +15,11 @@ main()
     printkinit();
     printk("\n");
     printk("xv6 kernel is booting\n");
+#ifdef LOCK_TTAS
+    printk("spinlock: TTAS\n");
+#else
+    printk("spinlock: TAS\n");
+#endif
     printk("\n");
     kinit();            // physical page allocator
     kvminit();          // create kernel page table
