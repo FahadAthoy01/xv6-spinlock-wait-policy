@@ -16,3 +16,11 @@ struct waitinfo {
 //   WAIT_YIELD  -> give up the CPU, then try again
 //   n >= 0      -> spin (read the lock) up to n times, then try again
 #define WAIT_YIELD (-1)
+
+// Event counters (mechanism, frozen). Index into lockstat() results.
+#define STAT_ACQUIRES 0  // successful plock_acquire() calls
+#define STAT_FAILS    1  // failed atomic swap attempts
+#define STAT_SPINS    2  // read-only spin steps while waiting
+#define STAT_YIELDS   3  // times a waiter gave up the CPU
+#define STAT_WAIT     4  // total time spent waiting (time-register ticks)
+#define NSTAT         5

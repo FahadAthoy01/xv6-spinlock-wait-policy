@@ -6,6 +6,7 @@
 #include "spinlock.h"
 #include "proc.h"
 #include "vm.h"
+#include "plock.h"
 
 uint64
 sys_exit(void)
@@ -109,4 +110,21 @@ sys_uptime(void)
   xticks = ticks;
   release(&tickslock);
   return xticks;
+}
+
+// lockstat(uint64 *out, int reset): copy the plock counters to user space.
+uint64
+sys_lockstat(void)
+{
+  uint64 addr;
+  int reset;
+  uint64 t[NSTAT];
+
+  argaddr(0, &addr);
+  argint(1, &reset);
+  plock_stats(t, reset);
+  struct proc *p = myproc();
+  if (copyout(p->pagetable, p->sz, addr, (char *)t, sizeof(t)) < 0)
+    return -1;
+  return 0;
 }

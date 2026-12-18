@@ -122,6 +122,7 @@ void            plock_init(struct plock*, char*);
 void            plock_acquire(struct plock*);
 void            plock_release(struct plock*);
 int             wait_policy(struct waitinfo*);
+void            plock_stats(uint64*, int);
 
 // sleeplock.c
 void            acquiresleep(struct sleeplock*);
