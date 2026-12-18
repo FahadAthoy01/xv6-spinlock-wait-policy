@@ -115,6 +115,14 @@ void            release(struct spinlock*);
 void            push_off(void);
 void            pop_off(void);
 
+// plock.c, policy.c
+struct plock;
+struct waitinfo;
+void            plock_init(struct plock*, char*);
+void            plock_acquire(struct plock*);
+void            plock_release(struct plock*);
+int             wait_policy(struct waitinfo*);
+
 // sleeplock.c
 void            acquiresleep(struct sleeplock*);
 void            releasesleep(struct sleeplock*);
