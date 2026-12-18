@@ -22,5 +22,6 @@ struct waitinfo {
 #define STAT_FAILS    1  // failed atomic swap attempts
 #define STAT_SPINS    2  // read-only spin steps while waiting
 #define STAT_YIELDS   3  // times a waiter gave up the CPU
-#define STAT_WAIT     4  // total time spent waiting (time-register ticks)
+#define STAT_WAIT     4  // CPU time burned waiting (ticks), not counting
+                         // time this process was switched out
 #define NSTAT         5

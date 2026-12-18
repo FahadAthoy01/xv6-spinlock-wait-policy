@@ -39,6 +39,8 @@ plock_acquire(struct plock *lk)
   struct waitinfo w;
   uint64 start = r_time();
   uint64 spins = 0, yields = 0;
+  struct proc *p = myproc();
+  uint64 off0 = p->offcpu;   // to subtract time spent switched out
 
   w.attempts = 0;
   w.waited = 0;
@@ -67,7 +69,7 @@ plock_acquire(struct plock *lk)
   count(STAT_FAILS, w.attempts);
   count(STAT_SPINS, spins);
   count(STAT_YIELDS, yields);
-  count(STAT_WAIT, r_time() - start);
+  count(STAT_WAIT, (r_time() - start) - (p->offcpu - off0));
 }
 
 void

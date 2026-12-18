@@ -492,7 +492,9 @@ sched(void)
     panic("sched interruptible");
 
   intena = mycpu()->intena;
+  uint64 t0 = r_time();
   swtch(&p->context, &mycpu()->context);
+  p->offcpu += r_time() - t0;   // P10: time this process was not running
   mycpu()->intena = intena;
 }
 
