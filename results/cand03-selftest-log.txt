@@ -1,0 +1,82 @@
+Building...
+CPUS=1
+  cpus=1 p=3 n=15000 cs=150 think=80 run 1/5: wait=796430 elapsed=1079310 OK
+  cpus=1 p=3 n=15000 cs=150 think=80 run 2/5: wait=803580 elapsed=1084590 OK
+  cpus=1 p=3 n=15000 cs=150 think=80 run 3/5: wait=1153620 elapsed=1075040 OK
+  cpus=1 p=3 n=15000 cs=150 think=80 run 4/5: wait=797190 elapsed=1077120 OK
+  cpus=1 p=3 n=15000 cs=150 think=80 run 5/5: wait=793320 elapsed=1072000 OK
+  cpus=1 p=6 n=8000 cs=400 think=200 run 1/5: wait=848410 elapsed=1243780 OK
+  cpus=1 p=6 n=8000 cs=400 think=200 run 2/5: wait=1267690 elapsed=1242020 OK
+  cpus=1 p=6 n=8000 cs=400 think=200 run 3/5: wait=849520 elapsed=1245570 OK
+  cpus=1 p=6 n=8000 cs=400 think=200 run 4/5: wait=847610 elapsed=1241320 OK
+  cpus=1 p=6 n=8000 cs=400 think=200 run 5/5: wait=851900 elapsed=1245820 OK
+  cpus=1 p=12 n=3000 cs=300 think=300 run 1/5: wait=635020 elapsed=971580 OK
+  cpus=1 p=12 n=3000 cs=300 think=300 run 2/5: wait=635530 elapsed=972290 OK
+  cpus=1 p=12 n=3000 cs=300 think=300 run 3/5: wait=658500 elapsed=1009500 OK
+  cpus=1 p=12 n=3000 cs=300 think=300 run 4/5: wait=1454280 elapsed=989270 OK
+  cpus=1 p=12 n=3000 cs=300 think=300 run 5/5: wait=1539530 elapsed=989510 OK
+CPUS=2
+  cpus=2 p=3 n=15000 cs=150 think=80 run 1/5: wait=807760 elapsed=1086610 OK
+  cpus=2 p=3 n=15000 cs=150 think=80 run 2/5: wait=849130 elapsed=1123590 OK
+  cpus=2 p=3 n=15000 cs=150 think=80 run 3/5: wait=940100 elapsed=1202440 OK
+  cpus=2 p=3 n=15000 cs=150 think=80 run 4/5: wait=1063290 elapsed=1262380 OK
+  cpus=2 p=3 n=15000 cs=150 think=80 run 5/5: wait=809890 elapsed=1089120 OK
+  cpus=2 p=6 n=8000 cs=400 think=200 run 1/5: wait=1027640 elapsed=1372710 OK
+  cpus=2 p=6 n=8000 cs=400 think=200 run 2/5: wait=1286000 elapsed=1456600 OK
+  cpus=2 p=6 n=8000 cs=400 think=200 run 3/5: wait=997120 elapsed=1350710 OK
+  cpus=2 p=6 n=8000 cs=400 think=200 run 4/5: wait=1227110 elapsed=1437890 OK
+  cpus=2 p=6 n=8000 cs=400 think=200 run 5/5: wait=955040 elapsed=1306630 OK
+  cpus=2 p=12 n=3000 cs=300 think=300 run 1/5: wait=922300 elapsed=1077720 OK
+  cpus=2 p=12 n=3000 cs=300 think=300 run 2/5: wait=1197050 elapsed=1218230 OK
+  cpus=2 p=12 n=3000 cs=300 think=300 run 3/5: wait=671170 elapsed=991290 OK
+  cpus=2 p=12 n=3000 cs=300 think=300 run 4/5: wait=703460 elapsed=999620 OK
+  cpus=2 p=12 n=3000 cs=300 think=300 run 5/5: wait=695210 elapsed=1012770 OK
+CPUS=4
+  cpus=4 p=3 n=15000 cs=150 think=80 run 1/5: wait=818040 elapsed=1104890 OK
+  cpus=4 p=3 n=15000 cs=150 think=80 run 2/5: wait=902170 elapsed=1170750 OK
+  cpus=4 p=3 n=15000 cs=150 think=80 run 3/5: wait=1109130 elapsed=1305070 OK
+  cpus=4 p=3 n=15000 cs=150 think=80 run 4/5: wait=819010 elapsed=1102860 OK
+  cpus=4 p=3 n=15000 cs=150 think=80 run 5/5: wait=826300 elapsed=1107830 OK
+  cpus=4 p=6 n=8000 cs=400 think=200 run 1/5: wait=1623650 elapsed=1690850 OK
+  cpus=4 p=6 n=8000 cs=400 think=200 run 2/5: wait=1176260 elapsed=1465540 OK
+  cpus=4 p=6 n=8000 cs=400 think=200 run 3/5: wait=3622320 elapsed=2585900 OK
+  cpus=4 p=6 n=8000 cs=400 think=200 run 4/5: wait=2024160 elapsed=1942410 OK
+  cpus=4 p=6 n=8000 cs=400 think=200 run 5/5: wait=1744140 elapsed=1763630 OK
+  cpus=4 p=12 n=3000 cs=300 think=300 run 1/5: wait=1124560 elapsed=1260510 OK
+  cpus=4 p=12 n=3000 cs=300 think=300 run 2/5: wait=2630170 elapsed=1720600 OK
+  cpus=4 p=12 n=3000 cs=300 think=300 run 3/5: wait=1787720 elapsed=1501620 OK
+  cpus=4 p=12 n=3000 cs=300 think=300 run 4/5: wait=658870 elapsed=991530 OK
+  cpus=4 p=12 n=3000 cs=300 think=300 run 5/5: wait=674550 elapsed=992930 OK
+CPUS=8
+  cpus=8 p=3 n=15000 cs=150 think=80 run 1/5: wait=805220 elapsed=1081470 OK
+  cpus=8 p=3 n=15000 cs=150 think=80 run 2/5: wait=943780 elapsed=1202970 OK
+  cpus=8 p=3 n=15000 cs=150 think=80 run 3/5: wait=803930 elapsed=1084110 OK
+  cpus=8 p=3 n=15000 cs=150 think=80 run 4/5: wait=814640 elapsed=1090640 OK
+  cpus=8 p=3 n=15000 cs=150 think=80 run 5/5: wait=955880 elapsed=1218830 OK
+  cpus=8 p=6 n=8000 cs=400 think=200 run 1/5: wait=884720 elapsed=1266570 OK
+  cpus=8 p=6 n=8000 cs=400 think=200 run 2/5: wait=2347660 elapsed=2101420 OK
+  cpus=8 p=6 n=8000 cs=400 think=200 run 3/5: wait=7259850 elapsed=4359520 OK
+  cpus=8 p=6 n=8000 cs=400 think=200 run 4/5: wait=1081640 elapsed=1401460 OK
+  cpus=8 p=6 n=8000 cs=400 think=200 run 5/5: wait=10149600 elapsed=5428640 OK
+  cpus=8 p=12 n=3000 cs=300 think=300 run 1/5: wait=1011510 elapsed=1208430 OK
+  cpus=8 p=12 n=3000 cs=300 think=300 run 2/5: wait=21089070 elapsed=7351240 OK
+  cpus=8 p=12 n=3000 cs=300 think=300 run 3/5: wait=638940 elapsed=998160 OK
+  cpus=8 p=12 n=3000 cs=300 think=300 run 4/5: wait=783080 elapsed=1054010 OK
+  cpus=8 p=12 n=3000 cs=300 think=300 run 5/5: wait=9957150 elapsed=4649770 OK
+
+case                                         wait(median)  elapsed(median) ok
+cpus=1 p=3 n=15000 cs=150 think=80                 797190          1077120 yes
+cpus=1 p=6 n=8000 cs=400 think=200                 849520          1243780 yes
+cpus=1 p=12 n=3000 cs=300 think=300                658500           989270 yes
+cpus=2 p=3 n=15000 cs=150 think=80                 849130          1123590 yes
+cpus=2 p=6 n=8000 cs=400 think=200                1027640          1372710 yes
+cpus=2 p=12 n=3000 cs=300 think=300                703460          1012770 yes
+cpus=4 p=3 n=15000 cs=150 think=80                 826300          1107830 yes
+cpus=4 p=6 n=8000 cs=400 think=200                1744140          1763630 yes
+cpus=4 p=12 n=3000 cs=300 think=300               1124560          1260510 yes
+cpus=8 p=3 n=15000 cs=150 think=80                 814640          1090640 yes
+cpus=8 p=6 n=8000 cs=400 think=200                2347660          2101420 yes
+cpus=8 p=12 n=3000 cs=300 think=300               1011510          1208430 yes
+
+wasted-wait ratio (score) = 0.414   elapsed ratio = 0.638
+ACCEPTED cand03: score 0.414 (lower is better, baseline = 1.000). Saved to results/cand03-selftest.json

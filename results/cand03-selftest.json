@@ -1,0 +1,1272 @@
+{
+ "name": "cand03",
+ "set": "selftest",
+ "runs": 5,
+ "date": "2026-12-18 23:06",
+ "summary": {
+  "cpus=1 p=3 n=15000 cs=150 think=80": {
+   "wait": {
+    "median": 797190,
+    "min": 793320,
+    "max": 1153620
+   },
+   "elapsed": {
+    "median": 1077120,
+    "min": 1072000,
+    "max": 1084590
+   },
+   "fails": {
+    "median": 2,
+    "min": 0,
+    "max": 4
+   },
+   "spins": {
+    "median": 50,
+    "min": 0,
+    "max": 100
+   },
+   "yields": {
+    "median": 1,
+    "min": 0,
+    "max": 2
+   },
+   "ok": true
+  },
+  "cpus=1 p=6 n=8000 cs=400 think=200": {
+   "wait": {
+    "median": 849520,
+    "min": 847610,
+    "max": 1267690
+   },
+   "elapsed": {
+    "median": 1243780,
+    "min": 1241320,
+    "max": 1245820
+   },
+   "fails": {
+    "median": 2,
+    "min": 0,
+    "max": 8
+   },
+   "spins": {
+    "median": 50,
+    "min": 0,
+    "max": 200
+   },
+   "yields": {
+    "median": 1,
+    "min": 0,
+    "max": 4
+   },
+   "ok": true
+  },
+  "cpus=1 p=12 n=3000 cs=300 think=300": {
+   "wait": {
+    "median": 658500,
+    "min": 635020,
+    "max": 1539530
+   },
+   "elapsed": {
+    "median": 989270,
+    "min": 971580,
+    "max": 1009500
+   },
+   "fails": {
+    "median": 14,
+    "min": 0,
+    "max": 16
+   },
+   "spins": {
+    "median": 350,
+    "min": 0,
+    "max": 400
+   },
+   "yields": {
+    "median": 7,
+    "min": 0,
+    "max": 8
+   },
+   "ok": true
+  },
+  "cpus=2 p=3 n=15000 cs=150 think=80": {
+   "wait": {
+    "median": 849130,
+    "min": 807760,
+    "max": 1063290
+   },
+   "elapsed": {
+    "median": 1123590,
+    "min": 1086610,
+    "max": 1262380
+   },
+   "fails": {
+    "median": 766,
+    "min": 0,
+    "max": 6055
+   },
+   "spins": {
+    "median": 7400,
+    "min": 0,
+    "max": 52650
+   },
+   "yields": {
+    "median": 618,
+    "min": 0,
+    "max": 5002
+   },
+   "ok": true
+  },
+  "cpus=2 p=6 n=8000 cs=400 think=200": {
+   "wait": {
+    "median": 1027640,
+    "min": 955040,
+    "max": 1286000
+   },
+   "elapsed": {
+    "median": 1372710,
+    "min": 1306630,
+    "max": 1456600
+   },
+   "fails": {
+    "median": 3651,
+    "min": 2193,
+    "max": 15845
+   },
+   "spins": {
+    "median": 32344,
+    "min": 20450,
+    "max": 232201
+   },
+   "yields": {
+    "median": 3004,
+    "min": 1784,
+    "max": 11200
+   },
+   "ok": true
+  },
+  "cpus=2 p=12 n=3000 cs=300 think=300": {
+   "wait": {
+    "median": 703460,
+    "min": 671170,
+    "max": 1197050
+   },
+   "elapsed": {
+    "median": 1012770,
+    "min": 991290,
+    "max": 1218230
+   },
+   "fails": {
+    "median": 811,
+    "min": 0,
+    "max": 20144
+   },
+   "spins": {
+    "median": 10500,
+    "min": 0,
+    "max": 354329
+   },
+   "yields": {
+    "median": 601,
+    "min": 0,
+    "max": 13055
+   },
+   "ok": true
+  },
+  "cpus=4 p=3 n=15000 cs=150 think=80": {
+   "wait": {
+    "median": 826300,
+    "min": 818040,
+    "max": 1109130
+   },
+   "elapsed": {
+    "median": 1107830,
+    "min": 1102860,
+    "max": 1305070
+   },
+   "fails": {
+    "median": 72,
+    "min": 0,
+    "max": 6106
+   },
+   "spins": {
+    "median": 550,
+    "min": 0,
+    "max": 58250
+   },
+   "yields": {
+    "median": 61,
+    "min": 0,
+    "max": 4941
+   },
+   "ok": true
+  },
+  "cpus=4 p=6 n=8000 cs=400 think=200": {
+   "wait": {
+    "median": 1744140,
+    "min": 1176260,
+    "max": 3622320
+   },
+   "elapsed": {
+    "median": 1763630,
+    "min": 1465540,
+    "max": 2585900
+   },
+   "fails": {
+    "median": 18157,
+    "min": 6735,
+    "max": 52804
+   },
+   "spins": {
+    "median": 191894,
+    "min": 66302,
+    "max": 529168
+   },
+   "yields": {
+    "median": 14345,
+    "min": 5407,
+    "max": 42193
+   },
+   "ok": true
+  },
+  "cpus=4 p=12 n=3000 cs=300 think=300": {
+   "wait": {
+    "median": 1124560,
+    "min": 658870,
+    "max": 2630170
+   },
+   "elapsed": {
+    "median": 1260510,
+    "min": 991530,
+    "max": 1720600
+   },
+   "fails": {
+    "median": 7541,
+    "min": 0,
+    "max": 43037
+   },
+   "spins": {
+    "median": 75655,
+    "min": 0,
+    "max": 464287
+   },
+   "yields": {
+    "median": 6023,
+    "min": 0,
+    "max": 33722
+   },
+   "ok": true
+  },
+  "cpus=8 p=3 n=15000 cs=150 think=80": {
+   "wait": {
+    "median": 814640,
+    "min": 803930,
+    "max": 955880
+   },
+   "elapsed": {
+    "median": 1090640,
+    "min": 1081470,
+    "max": 1218830
+   },
+   "fails": {
+    "median": 187,
+    "min": 0,
+    "max": 2615
+   },
+   "spins": {
+    "median": 1900,
+    "min": 0,
+    "max": 22750
+   },
+   "yields": {
+    "median": 149,
+    "min": 0,
+    "max": 2160
+   },
+   "ok": true
+  },
+  "cpus=8 p=6 n=8000 cs=400 think=200": {
+   "wait": {
+    "median": 2347660,
+    "min": 884720,
+    "max": 10149600
+   },
+   "elapsed": {
+    "median": 2101420,
+    "min": 1266570,
+    "max": 5428640
+   },
+   "fails": {
+    "median": 24267,
+    "min": 552,
+    "max": 63251
+   },
+   "spins": {
+    "median": 236784,
+    "min": 7550,
+    "max": 483518
+   },
+   "yields": {
+    "median": 19513,
+    "min": 401,
+    "max": 53397
+   },
+   "ok": true
+  },
+  "cpus=8 p=12 n=3000 cs=300 think=300": {
+   "wait": {
+    "median": 1011510,
+    "min": 638940,
+    "max": 21089070
+   },
+   "elapsed": {
+    "median": 1208430,
+    "min": 998160,
+    "max": 7351240
+   },
+   "fails": {
+    "median": 5582,
+    "min": 0,
+    "max": 77607
+   },
+   "spins": {
+    "median": 53716,
+    "min": 0,
+    "max": 431231
+   },
+   "yields": {
+    "median": 4503,
+    "min": 0,
+    "max": 68776
+   },
+   "ok": true
+  }
+ },
+ "raw": {
+  "cpus=1 p=3 n=15000 cs=150 think=80": [
+   {
+    "p": 3,
+    "n": 15000,
+    "cs": 150,
+    "think": 80,
+    "elapsed": 1079310,
+    "count": 45000,
+    "expected": 45000,
+    "acquires": 45000,
+    "fails": 0,
+    "spins": 0,
+    "yields": 0,
+    "wait": 796430,
+    "ok": true
+   },
+   {
+    "p": 3,
+    "n": 15000,
+    "cs": 150,
+    "think": 80,
+    "elapsed": 1084590,
+    "count": 45000,
+    "expected": 45000,
+    "acquires": 45000,
+    "fails": 2,
+    "spins": 50,
+    "yields": 1,
+    "wait": 803580,
+    "ok": true
+   },
+   {
+    "p": 3,
+    "n": 15000,
+    "cs": 150,
+    "think": 80,
+    "elapsed": 1075040,
+    "count": 45000,
+    "expected": 45000,
+    "acquires": 45000,
+    "fails": 0,
+    "spins": 0,
+    "yields": 0,
+    "wait": 1153620,
+    "ok": true
+   },
+   {
+    "p": 3,
+    "n": 15000,
+    "cs": 150,
+    "think": 80,
+    "elapsed": 1077120,
+    "count": 45000,
+    "expected": 45000,
+    "acquires": 45000,
+    "fails": 4,
+    "spins": 100,
+    "yields": 2,
+    "wait": 797190,
+    "ok": true
+   },
+   {
+    "p": 3,
+    "n": 15000,
+    "cs": 150,
+    "think": 80,
+    "elapsed": 1072000,
+    "count": 45000,
+    "expected": 45000,
+    "acquires": 45000,
+    "fails": 4,
+    "spins": 100,
+    "yields": 2,
+    "wait": 793320,
+    "ok": true
+   }
+  ],
+  "cpus=1 p=6 n=8000 cs=400 think=200": [
+   {
+    "p": 6,
+    "n": 8000,
+    "cs": 400,
+    "think": 200,
+    "elapsed": 1243780,
+    "count": 48000,
+    "expected": 48000,
+    "acquires": 48000,
+    "fails": 2,
+    "spins": 50,
+    "yields": 1,
+    "wait": 848410,
+    "ok": true
+   },
+   {
+    "p": 6,
+    "n": 8000,
+    "cs": 400,
+    "think": 200,
+    "elapsed": 1242020,
+    "count": 48000,
+    "expected": 48000,
+    "acquires": 48000,
+    "fails": 0,
+    "spins": 0,
+    "yields": 0,
+    "wait": 1267690,
+    "ok": true
+   },
+   {
+    "p": 6,
+    "n": 8000,
+    "cs": 400,
+    "think": 200,
+    "elapsed": 1245570,
+    "count": 48000,
+    "expected": 48000,
+    "acquires": 48000,
+    "fails": 8,
+    "spins": 200,
+    "yields": 4,
+    "wait": 849520,
+    "ok": true
+   },
+   {
+    "p": 6,
+    "n": 8000,
+    "cs": 400,
+    "think": 200,
+    "elapsed": 1241320,
+    "count": 48000,
+    "expected": 48000,
+    "acquires": 48000,
+    "fails": 0,
+    "spins": 0,
+    "yields": 0,
+    "wait": 847610,
+    "ok": true
+   },
+   {
+    "p": 6,
+    "n": 8000,
+    "cs": 400,
+    "think": 200,
+    "elapsed": 1245820,
+    "count": 48000,
+    "expected": 48000,
+    "acquires": 48000,
+    "fails": 4,
+    "spins": 100,
+    "yields": 2,
+    "wait": 851900,
+    "ok": true
+   }
+  ],
+  "cpus=1 p=12 n=3000 cs=300 think=300": [
+   {
+    "p": 12,
+    "n": 3000,
+    "cs": 300,
+    "think": 300,
+    "elapsed": 971580,
+    "count": 36000,
+    "expected": 36000,
+    "acquires": 36000,
+    "fails": 14,
+    "spins": 350,
+    "yields": 7,
+    "wait": 635020,
+    "ok": true
+   },
+   {
+    "p": 12,
+    "n": 3000,
+    "cs": 300,
+    "think": 300,
+    "elapsed": 972290,
+    "count": 36000,
+    "expected": 36000,
+    "acquires": 36000,
+    "fails": 14,
+    "spins": 350,
+    "yields": 7,
+    "wait": 635530,
+    "ok": true
+   },
+   {
+    "p": 12,
+    "n": 3000,
+    "cs": 300,
+    "think": 300,
+    "elapsed": 1009500,
+    "count": 36000,
+    "expected": 36000,
+    "acquires": 36000,
+    "fails": 16,
+    "spins": 400,
+    "yields": 8,
+    "wait": 658500,
+    "ok": true
+   },
+   {
+    "p": 12,
+    "n": 3000,
+    "cs": 300,
+    "think": 300,
+    "elapsed": 989270,
+    "count": 36000,
+    "expected": 36000,
+    "acquires": 36000,
+    "fails": 0,
+    "spins": 0,
+    "yields": 0,
+    "wait": 1454280,
+    "ok": true
+   },
+   {
+    "p": 12,
+    "n": 3000,
+    "cs": 300,
+    "think": 300,
+    "elapsed": 989510,
+    "count": 36000,
+    "expected": 36000,
+    "acquires": 36000,
+    "fails": 0,
+    "spins": 0,
+    "yields": 0,
+    "wait": 1539530,
+    "ok": true
+   }
+  ],
+  "cpus=2 p=3 n=15000 cs=150 think=80": [
+   {
+    "p": 3,
+    "n": 15000,
+    "cs": 150,
+    "think": 80,
+    "elapsed": 1086610,
+    "count": 45000,
+    "expected": 45000,
+    "acquires": 45000,
+    "fails": 0,
+    "spins": 0,
+    "yields": 0,
+    "wait": 807760,
+    "ok": true
+   },
+   {
+    "p": 3,
+    "n": 15000,
+    "cs": 150,
+    "think": 80,
+    "elapsed": 1123590,
+    "count": 45000,
+    "expected": 45000,
+    "acquires": 45000,
+    "fails": 766,
+    "spins": 7400,
+    "yields": 618,
+    "wait": 849130,
+    "ok": true
+   },
+   {
+    "p": 3,
+    "n": 15000,
+    "cs": 150,
+    "think": 80,
+    "elapsed": 1202440,
+    "count": 45000,
+    "expected": 45000,
+    "acquires": 45000,
+    "fails": 2217,
+    "spins": 22100,
+    "yields": 1775,
+    "wait": 940100,
+    "ok": true
+   },
+   {
+    "p": 3,
+    "n": 15000,
+    "cs": 150,
+    "think": 80,
+    "elapsed": 1262380,
+    "count": 45000,
+    "expected": 45000,
+    "acquires": 45000,
+    "fails": 6055,
+    "spins": 52650,
+    "yields": 5002,
+    "wait": 1063290,
+    "ok": true
+   },
+   {
+    "p": 3,
+    "n": 15000,
+    "cs": 150,
+    "think": 80,
+    "elapsed": 1089120,
+    "count": 45000,
+    "expected": 45000,
+    "acquires": 45000,
+    "fails": 0,
+    "spins": 0,
+    "yields": 0,
+    "wait": 809890,
+    "ok": true
+   }
+  ],
+  "cpus=2 p=6 n=8000 cs=400 think=200": [
+   {
+    "p": 6,
+    "n": 8000,
+    "cs": 400,
+    "think": 200,
+    "elapsed": 1372710,
+    "count": 48000,
+    "expected": 48000,
+    "acquires": 48000,
+    "fails": 3651,
+    "spins": 32344,
+    "yields": 3004,
+    "wait": 1027640,
+    "ok": true
+   },
+   {
+    "p": 6,
+    "n": 8000,
+    "cs": 400,
+    "think": 200,
+    "elapsed": 1456600,
+    "count": 48000,
+    "expected": 48000,
+    "acquires": 48000,
+    "fails": 15845,
+    "spins": 232201,
+    "yields": 11200,
+    "wait": 1286000,
+    "ok": true
+   },
+   {
+    "p": 6,
+    "n": 8000,
+    "cs": 400,
+    "think": 200,
+    "elapsed": 1350710,
+    "count": 48000,
+    "expected": 48000,
+    "acquires": 48000,
+    "fails": 3191,
+    "spins": 29700,
+    "yields": 2597,
+    "wait": 997120,
+    "ok": true
+   },
+   {
+    "p": 6,
+    "n": 8000,
+    "cs": 400,
+    "think": 200,
+    "elapsed": 1437890,
+    "count": 48000,
+    "expected": 48000,
+    "acquires": 48000,
+    "fails": 13045,
+    "spins": 189601,
+    "yields": 9252,
+    "wait": 1227110,
+    "ok": true
+   },
+   {
+    "p": 6,
+    "n": 8000,
+    "cs": 400,
+    "think": 200,
+    "elapsed": 1306630,
+    "count": 48000,
+    "expected": 48000,
+    "acquires": 48000,
+    "fails": 2193,
+    "spins": 20450,
+    "yields": 1784,
+    "wait": 955040,
+    "ok": true
+   }
+  ],
+  "cpus=2 p=12 n=3000 cs=300 think=300": [
+   {
+    "p": 12,
+    "n": 3000,
+    "cs": 300,
+    "think": 300,
+    "elapsed": 1077720,
+    "count": 36000,
+    "expected": 36000,
+    "acquires": 36000,
+    "fails": 11852,
+    "spins": 195451,
+    "yields": 7942,
+    "wait": 922300,
+    "ok": true
+   },
+   {
+    "p": 12,
+    "n": 3000,
+    "cs": 300,
+    "think": 300,
+    "elapsed": 1218230,
+    "count": 36000,
+    "expected": 36000,
+    "acquires": 36000,
+    "fails": 20144,
+    "spins": 354329,
+    "yields": 13055,
+    "wait": 1197050,
+    "ok": true
+   },
+   {
+    "p": 12,
+    "n": 3000,
+    "cs": 300,
+    "think": 300,
+    "elapsed": 991290,
+    "count": 36000,
+    "expected": 36000,
+    "acquires": 36000,
+    "fails": 0,
+    "spins": 0,
+    "yields": 0,
+    "wait": 671170,
+    "ok": true
+   },
+   {
+    "p": 12,
+    "n": 3000,
+    "cs": 300,
+    "think": 300,
+    "elapsed": 999620,
+    "count": 36000,
+    "expected": 36000,
+    "acquires": 36000,
+    "fails": 203,
+    "spins": 1700,
+    "yields": 169,
+    "wait": 703460,
+    "ok": true
+   },
+   {
+    "p": 12,
+    "n": 3000,
+    "cs": 300,
+    "think": 300,
+    "elapsed": 1012770,
+    "count": 36000,
+    "expected": 36000,
+    "acquires": 36000,
+    "fails": 811,
+    "spins": 10500,
+    "yields": 601,
+    "wait": 695210,
+    "ok": true
+   }
+  ],
+  "cpus=4 p=3 n=15000 cs=150 think=80": [
+   {
+    "p": 3,
+    "n": 15000,
+    "cs": 150,
+    "think": 80,
+    "elapsed": 1104890,
+    "count": 45000,
+    "expected": 45000,
+    "acquires": 45000,
+    "fails": 0,
+    "spins": 0,
+    "yields": 0,
+    "wait": 818040,
+    "ok": true
+   },
+   {
+    "p": 3,
+    "n": 15000,
+    "cs": 150,
+    "think": 80,
+    "elapsed": 1170750,
+    "count": 45000,
+    "expected": 45000,
+    "acquires": 45000,
+    "fails": 1354,
+    "spins": 13500,
+    "yields": 1084,
+    "wait": 902170,
+    "ok": true
+   },
+   {
+    "p": 3,
+    "n": 15000,
+    "cs": 150,
+    "think": 80,
+    "elapsed": 1305070,
+    "count": 45000,
+    "expected": 45000,
+    "acquires": 45000,
+    "fails": 6106,
+    "spins": 58250,
+    "yields": 4941,
+    "wait": 1109130,
+    "ok": true
+   },
+   {
+    "p": 3,
+    "n": 15000,
+    "cs": 150,
+    "think": 80,
+    "elapsed": 1102860,
+    "count": 45000,
+    "expected": 45000,
+    "acquires": 45000,
+    "fails": 0,
+    "spins": 0,
+    "yields": 0,
+    "wait": 819010,
+    "ok": true
+   },
+   {
+    "p": 3,
+    "n": 15000,
+    "cs": 150,
+    "think": 80,
+    "elapsed": 1107830,
+    "count": 45000,
+    "expected": 45000,
+    "acquires": 45000,
+    "fails": 72,
+    "spins": 550,
+    "yields": 61,
+    "wait": 826300,
+    "ok": true
+   }
+  ],
+  "cpus=4 p=6 n=8000 cs=400 think=200": [
+   {
+    "p": 6,
+    "n": 8000,
+    "cs": 400,
+    "think": 200,
+    "elapsed": 1690850,
+    "count": 48000,
+    "expected": 48000,
+    "acquires": 48000,
+    "fails": 17519,
+    "spins": 191894,
+    "yields": 13672,
+    "wait": 1623650,
+    "ok": true
+   },
+   {
+    "p": 6,
+    "n": 8000,
+    "cs": 400,
+    "think": 200,
+    "elapsed": 1465540,
+    "count": 48000,
+    "expected": 48000,
+    "acquires": 48000,
+    "fails": 6735,
+    "spins": 66302,
+    "yields": 5407,
+    "wait": 1176260,
+    "ok": true
+   },
+   {
+    "p": 6,
+    "n": 8000,
+    "cs": 400,
+    "think": 200,
+    "elapsed": 2585900,
+    "count": 48000,
+    "expected": 48000,
+    "acquires": 48000,
+    "fails": 52804,
+    "spins": 529168,
+    "yields": 42193,
+    "wait": 3622320,
+    "ok": true
+   },
+   {
+    "p": 6,
+    "n": 8000,
+    "cs": 400,
+    "think": 200,
+    "elapsed": 1942410,
+    "count": 48000,
+    "expected": 48000,
+    "acquires": 48000,
+    "fails": 19872,
+    "spins": 193881,
+    "yields": 15982,
+    "wait": 2024160,
+    "ok": true
+   },
+   {
+    "p": 6,
+    "n": 8000,
+    "cs": 400,
+    "think": 200,
+    "elapsed": 1763630,
+    "count": 48000,
+    "expected": 48000,
+    "acquires": 48000,
+    "fails": 18157,
+    "spins": 190355,
+    "yields": 14345,
+    "wait": 1744140,
+    "ok": true
+   }
+  ],
+  "cpus=4 p=12 n=3000 cs=300 think=300": [
+   {
+    "p": 12,
+    "n": 3000,
+    "cs": 300,
+    "think": 300,
+    "elapsed": 1260510,
+    "count": 36000,
+    "expected": 36000,
+    "acquires": 36000,
+    "fails": 7541,
+    "spins": 75655,
+    "yields": 6023,
+    "wait": 1124560,
+    "ok": true
+   },
+   {
+    "p": 12,
+    "n": 3000,
+    "cs": 300,
+    "think": 300,
+    "elapsed": 1720600,
+    "count": 36000,
+    "expected": 36000,
+    "acquires": 36000,
+    "fails": 43037,
+    "spins": 464287,
+    "yields": 33722,
+    "wait": 2630170,
+    "ok": true
+   },
+   {
+    "p": 12,
+    "n": 3000,
+    "cs": 300,
+    "think": 300,
+    "elapsed": 1501620,
+    "count": 36000,
+    "expected": 36000,
+    "acquires": 36000,
+    "fails": 21319,
+    "spins": 218316,
+    "yields": 16937,
+    "wait": 1787720,
+    "ok": true
+   },
+   {
+    "p": 12,
+    "n": 3000,
+    "cs": 300,
+    "think": 300,
+    "elapsed": 991530,
+    "count": 36000,
+    "expected": 36000,
+    "acquires": 36000,
+    "fails": 0,
+    "spins": 0,
+    "yields": 0,
+    "wait": 658870,
+    "ok": true
+   },
+   {
+    "p": 12,
+    "n": 3000,
+    "cs": 300,
+    "think": 300,
+    "elapsed": 992930,
+    "count": 36000,
+    "expected": 36000,
+    "acquires": 36000,
+    "fails": 347,
+    "spins": 4450,
+    "yields": 258,
+    "wait": 674550,
+    "ok": true
+   }
+  ],
+  "cpus=8 p=3 n=15000 cs=150 think=80": [
+   {
+    "p": 3,
+    "n": 15000,
+    "cs": 150,
+    "think": 80,
+    "elapsed": 1081470,
+    "count": 45000,
+    "expected": 45000,
+    "acquires": 45000,
+    "fails": 14,
+    "spins": 200,
+    "yields": 10,
+    "wait": 805220,
+    "ok": true
+   },
+   {
+    "p": 3,
+    "n": 15000,
+    "cs": 150,
+    "think": 80,
+    "elapsed": 1202970,
+    "count": 45000,
+    "expected": 45000,
+    "acquires": 45000,
+    "fails": 2261,
+    "spins": 15850,
+    "yields": 1944,
+    "wait": 943780,
+    "ok": true
+   },
+   {
+    "p": 3,
+    "n": 15000,
+    "cs": 150,
+    "think": 80,
+    "elapsed": 1084110,
+    "count": 45000,
+    "expected": 45000,
+    "acquires": 45000,
+    "fails": 0,
+    "spins": 0,
+    "yields": 0,
+    "wait": 803930,
+    "ok": true
+   },
+   {
+    "p": 3,
+    "n": 15000,
+    "cs": 150,
+    "think": 80,
+    "elapsed": 1090640,
+    "count": 45000,
+    "expected": 45000,
+    "acquires": 45000,
+    "fails": 187,
+    "spins": 1900,
+    "yields": 149,
+    "wait": 814640,
+    "ok": true
+   },
+   {
+    "p": 3,
+    "n": 15000,
+    "cs": 150,
+    "think": 80,
+    "elapsed": 1218830,
+    "count": 45000,
+    "expected": 45000,
+    "acquires": 45000,
+    "fails": 2615,
+    "spins": 22750,
+    "yields": 2160,
+    "wait": 955880,
+    "ok": true
+   }
+  ],
+  "cpus=8 p=6 n=8000 cs=400 think=200": [
+   {
+    "p": 6,
+    "n": 8000,
+    "cs": 400,
+    "think": 200,
+    "elapsed": 1266570,
+    "count": 48000,
+    "expected": 48000,
+    "acquires": 48000,
+    "fails": 552,
+    "spins": 7550,
+    "yields": 401,
+    "wait": 884720,
+    "ok": true
+   },
+   {
+    "p": 6,
+    "n": 8000,
+    "cs": 400,
+    "think": 200,
+    "elapsed": 2101420,
+    "count": 48000,
+    "expected": 48000,
+    "acquires": 48000,
+    "fails": 24267,
+    "spins": 236784,
+    "yields": 19513,
+    "wait": 2347660,
+    "ok": true
+   },
+   {
+    "p": 6,
+    "n": 8000,
+    "cs": 400,
+    "think": 200,
+    "elapsed": 4359520,
+    "count": 48000,
+    "expected": 48000,
+    "acquires": 48000,
+    "fails": 54847,
+    "spins": 446029,
+    "yields": 45774,
+    "wait": 7259850,
+    "ok": true
+   },
+   {
+    "p": 6,
+    "n": 8000,
+    "cs": 400,
+    "think": 200,
+    "elapsed": 1401460,
+    "count": 48000,
+    "expected": 48000,
+    "acquires": 48000,
+    "fails": 4784,
+    "spins": 50851,
+    "yields": 3766,
+    "wait": 1081640,
+    "ok": true
+   },
+   {
+    "p": 6,
+    "n": 8000,
+    "cs": 400,
+    "think": 200,
+    "elapsed": 5428640,
+    "count": 48000,
+    "expected": 48000,
+    "acquires": 48000,
+    "fails": 63251,
+    "spins": 483518,
+    "yields": 53397,
+    "wait": 10149600,
+    "ok": true
+   }
+  ],
+  "cpus=8 p=12 n=3000 cs=300 think=300": [
+   {
+    "p": 12,
+    "n": 3000,
+    "cs": 300,
+    "think": 300,
+    "elapsed": 1208430,
+    "count": 36000,
+    "expected": 36000,
+    "acquires": 36000,
+    "fails": 5582,
+    "spins": 53716,
+    "yields": 4503,
+    "wait": 1011510,
+    "ok": true
+   },
+   {
+    "p": 12,
+    "n": 3000,
+    "cs": 300,
+    "think": 300,
+    "elapsed": 7351240,
+    "count": 36000,
+    "expected": 36000,
+    "acquires": 36000,
+    "fails": 77607,
+    "spins": 431231,
+    "yields": 68776,
+    "wait": 21089070,
+    "ok": true
+   },
+   {
+    "p": 12,
+    "n": 3000,
+    "cs": 300,
+    "think": 300,
+    "elapsed": 998160,
+    "count": 36000,
+    "expected": 36000,
+    "acquires": 36000,
+    "fails": 0,
+    "spins": 0,
+    "yields": 0,
+    "wait": 638940,
+    "ok": true
+   },
+   {
+    "p": 12,
+    "n": 3000,
+    "cs": 300,
+    "think": 300,
+    "elapsed": 1054010,
+    "count": 36000,
+    "expected": 36000,
+    "acquires": 36000,
+    "fails": 2706,
+    "spins": 28818,
+    "yields": 2128,
+    "wait": 783080,
+    "ok": true
+   },
+   {
+    "p": 12,
+    "n": 3000,
+    "cs": 300,
+    "think": 300,
+    "elapsed": 4649770,
+    "count": 36000,
+    "expected": 36000,
+    "acquires": 36000,
+    "fails": 38176,
+    "spins": 241766,
+    "yields": 33225,
+    "wait": 9957150,
+    "ok": true
+   }
+  ]
+ },
+ "score": 0.4138461904250629,
+ "elapsed_ratio": 0.6379791212863719
+}
