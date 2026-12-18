@@ -128,3 +128,50 @@ sys_lockstat(void)
     return -1;
   return 0;
 }
+
+// ---- P10 benchmark (mechanism, frozen) ----
+static struct plock benchlock = { 0, "bench" };
+static uint64 bench_count;   // protected by benchlock
+
+// Busy work for n steps (the compiler cannot remove it).
+static void
+work(int n)
+{
+  for (int i = 0; i < n; i++)
+    __asm__ volatile("nop");
+}
+
+// lockbench(rounds, cs, think):
+//   rounds > 0 : do `rounds` times: acquire benchlock, critical section
+//                of `cs` steps, release, then `think` steps outside.
+//   rounds = -1: return the shared counter and reset it to 0.
+//   rounds = -2: return the current time-register value.
+uint64
+sys_lockbench(void)
+{
+  int rounds, cs, think;
+
+  argint(0, &rounds);
+  argint(1, &cs);
+  argint(2, &think);
+
+  if (rounds == -1) {
+    uint64 c = bench_count;
+    bench_count = 0;
+    return c;
+  }
+  if (rounds == -2)
+    return r_time();
+
+  for (int r = 0; r < rounds; r++) {
+    plock_acquire(&benchlock);
+    // Read, wait, then write: if two CPUs were ever inside at the
+    // same time, an increment would be lost and the final count wrong.
+    uint64 v = __atomic_load_n(&bench_count, __ATOMIC_RELAXED);
+    work(cs);
+    __atomic_store_n(&bench_count, v + 1, __ATOMIC_RELAXED);
+    plock_release(&benchlock);
+    work(think);
+  }
+  return 0;
+}
